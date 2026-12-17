@@ -18,9 +18,9 @@
 ### 👨‍💻 About Me
 
 - 🚀 **Currently Building**: Autonomous multi-agent QA teams with **CrewAI**, domain-routed **RAG applications**, and privacy-first **Local LLM Test Generators**.
-- 🧪 **LLM Evaluation**: Implementing production-grade evaluation suites with **DeepEval** across Text, Voice, and Video modalities with threshold-based quality gates.
+- 🧪 **LLM Evaluation**: Implementing production-grade evaluation suites and CI/CD quality gates with **DeepEval** and **Promptfoo** across Text, Voice, and Video modalities.
 - 🔄 **Framework Modernization**: Migrating legacy Selenium test suites to **Playwright (TypeScript / Python)** using local LLMs (Ollama + CodeLlama).
-- 💬 **Ask me about**: **Playwright, Selenium, SDET Architecture, CrewAI, LangFlow, RAG Workflows, DeepEval, Python, TypeScript, CI/CD & TestOps**.
+- 💬 **Ask me about**: **Playwright, Selenium, SDET Architecture, CrewAI, LangFlow, RAG Workflows, DeepEval, Promptfoo, Python, TypeScript, CI/CD & TestOps**.
 - 📫 **How to reach me**: **[prmd.sh7@gmail.com](mailto:prmd.sh7@gmail.com)** • **[GitHub Profile](https://github.com/pramods7)**
 
 ---
@@ -45,6 +45,8 @@
 #### 🤖 **AI, Agentic Automation & LLM Evaluation**
 ![CrewAI](https://img.shields.io/badge/CrewAI-FF4B4B?style=for-the-badge&logo=crewai&logoColor=white)
 ![DeepEval](https://img.shields.io/badge/DeepEval-10B981?style=for-the-badge&logo=openai&logoColor=white)
+![Promptfoo](https://img.shields.io/badge/Promptfoo-EF4444?style=for-the-badge&logo=probot&logoColor=white)
+![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
 ![LangFlow](https://img.shields.io/badge/LangFlow-0052CC?style=for-the-badge&logo=meta&logoColor=white)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
@@ -87,7 +89,7 @@
 | :--- | :--- | :--- |
 | **Framework Design** | Page Object Model (POM), Data-Driven, BDD | Modular, cross-browser, and multi-tenant UI/API test architectures |
 | **AI & Agentic QA** | Multi-Agent Systems, Autonomous Triaging, MCPs | CrewAI agents generating test plans from Jira tickets with automated reporting |
-| **LLM Evaluation (SDET)** | DeepEval, G-Eval, Multimodal Quality Gates | Answer relevancy, faithfulness, hallucination metrics, WER & latency testing |
+| **LLM Evaluation (SDET)** | DeepEval, Promptfoo, G-Eval, CI/CD Quality Gates | Answer relevancy, faithfulness, hallucination metrics, LLM-as-a-judge & merge gates |
 | **RAG Architectures** | Pre/Post-Retrieval, Semantic Splitting, Re-ranking | Full-stack RAG tools with ChromaDB vector stores and Cohere rerank optimization |
 | **DevOps & Quality Gates** | CI/CD Pipelines, Matrix Execution, TestOps | Automated smoke/regression pipelines blocking broken releases |
 
@@ -97,6 +99,7 @@
 
 | Repository | Description | Key Tech Stack |
 | :--- | :--- | :--- |
+| 🛡️ [**LLM_Eval_CICD_Pipeline**](https://github.com/pramods7/LLM_Eval_CICD_Pipeline) | End-to-end LLM evaluation & CI/CD quality gate pipeline with a shared runtime prompt, 18 hybrid Promptfoo checks (JS guardrails + LLM-as-a-judge), and GitHub Actions merge gating. | `Python`, `Google Gemini`, `Promptfoo`, `GitHub Actions`, `Pytest` |
 | 🤖 [**CREW_AI_AGENT**](https://github.com/pramods7/CREW_AI_AGENT) | Autonomous multi-agent QA system for test planning, bug triaging, and Jira ticket synthesis using specialized collaborative agents. | `Python`, `CrewAI`, `Jira API`, `Ollama` |
 | 🔄 [**SeleniumToPlaywright**](https://github.com/pramods7/SeleniumToPlaywright) | Privacy-preserving AI migration tool that converts legacy Selenium Java suites into modern Playwright TypeScript/Python with local LLMs. | `React`, `TypeScript`, `Node.js`, `Ollama`, `CodeLlama` |
 | 📊 [**Vector_Embeddings_Visualizer**](https://github.com/pramods7/Vector_Embeddings_Visualizer) | Interactive chunking and embeddings playground for visualizing text splitting, cosine similarity, and vector embeddings in real-time. | `FastAPI`, `HTML5/CSS`, `Ollama`, `OpenAI` |
